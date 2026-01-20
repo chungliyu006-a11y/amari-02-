@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amarisoft 公司與產品介紹｜Device Testing / Network Emulators & Network Testing / UE Emulators</title>
+  <meta name="description" content="Amarisoft 公司簡介（150字以上）與兩大產品線：Device testing - Network Emulators、Network testing - UE Emulators（各150字以上）。" />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#111a2e; --muted:#9fb0d0; --text:#e8eeff;
+      --accent:#66d9ff; --border:rgba(255,255,255,.10);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans TC","PingFang TC","Microsoft JhengHei", sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 700px at 20% 0%, rgba(102,217,255,.18), transparent 50%),
+        radial-gradient(1000px 600px at 80% 10%, rgba(167,255,131,.12), transparent 55%),
+        var(--bg);
+      line-height:1.75;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:980px; margin:0 auto; padding:26px 18px 52px}
+    header{
+      padding:20px 18px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .kicker{color:var(--muted); font-size:.95rem}
+    h1{margin:.35rem 0 .4rem; font-size:1.85rem}
+    .muted{color:var(--muted)}
+    .grid{display:grid; grid-template-columns: 1fr; gap:14px; margin-top:16px}
+    .card{
+      border:1px solid var(--border);
+      background: rgba(17,26,46,.58);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:16px 16px 14px;
+      backdrop-filter: blur(8px);
+    }
+    .card h2{margin:0 0 8px; font-size:1.25rem}
+    .card p{margin:10px 0; color: rgba(232,238,255,.88)}
+    .links{display:flex; flex-wrap:wrap; gap:10px; margin-top:10px}
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:9px 12px;
+      border-radius: 12px;
+      border:1px solid rgba(102,217,255,.35);
+      background: rgba(102,217,255,.10);
+      color: var(--text);
+      text-decoration:none;
+      width: fit-content;
+    }
+    .btn:hover{background: rgba(102,217,255,.16); text-decoration:none}
+    footer{margin-top:18px; text-align:center; color: rgba(232,238,255,.65); font-size:.9rem}
+    .note{font-size:.92rem}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">One-page Web (HTTPS)｜Company • Device Testing • Network Testing</div>
+      <h1>Amarisoft 公司與產品介紹</h1>
+      <div class="muted note">
+        官方網站：<a href="https://www.amarisoft.com/" target="_blank" rel="noopener">https://www.amarisoft.com/</a> ｜ 官方文件：<a href="https://tech-academy.amarisoft.com/" target="_blank" rel="noopener">https://tech-academy.amarisoft.com/</a>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card" id="company">
+        <h2>公司簡介（150字以上）</h2>
+        <p>
+          Amarisoft 是一家以「高度軟體化」為核心的行動通訊技術供應商，擅長把 4G LTE 與 5G NR 的基地台（eNB/gNB）、核心網（EPC/5GC）以及 UE/流量產生能力做成可部署、可自動化、可重現的軟體平台。對研發與驗證團隊而言，它的價值不只在於「能連上」，更在於能用腳本精準控制網路參數、流程、計時與事件觸發，快速定位互通性問題、回歸測試差異與性能瓶頸。這類平台常被用於實驗室驗證、私有網 PoC、設備認證前的預先測試、以及需要長時間穩定運行的壓力測試環境，讓工程團隊以更低的迭代成本加速產品成熟。
+        </p>
+        <div class="links">
+          <a class="btn" href="https://www.amarisoft.com/technology" target="_blank" rel="noopener">Technology ↗</a>
+          <a class="btn" href="https://tech-academy.amarisoft.com/" target="_blank" rel="noopener">Tech Academy ↗</a>
+        </div>
+      </section>
+
+      <section class="card" id="device-testing">
+        <h2>產品簡介：Device testing - Network Emulators（設備測試 - 網路模擬器，150字以上）</h2>
+        <p>
+          Device testing - Network Emulators 的定位，是把「基地台 + 核心網」做成一套可控的網路模擬環境，專門用來測 UE、模組、CPE、IoT 終端的功能與互通性。以 AMARI Callbox 類型的系統為例，它可以模擬不同制式（LTE/NR）、不同小區設定、頻段/帶寬/調變編碼、承載與 QoS 行為，並在測試過程中精準觸發註冊、附著、切換、掉線重連、VoLTE/IMS（視配置）等流程。工程團隊可以用它重現「特定網路條件下才會發生」的問題，驗證韌體或協定棧修正是否有效；也能量測吞吐、時延、丟包與穩定性，做為產品認證與量產前的風險降低手段。對做私有網 PoC 的客戶而言，它同時也是快速搭建端到端示範網路的捷徑。
+        </p>
+        <div class="links">
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/device-testing/device-products" target="_blank" rel="noopener">Device products（Callbox）↗</a>
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/device-testing/device-products/amari-callbox-classic" target="_blank" rel="noopener">Callbox Classic ↗</a>
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/device-testing/device-products/amari-callbox-advanced" target="_blank" rel="noopener">Callbox Advanced ↗</a>
+        </div>
+      </section>
+
+      <section class="card" id="network-testing">
+        <h2>產品簡介：Network testing - UE Emulators（網路測試 - UE 模擬器，150字以上）</h2>
+        <p>
+          Network testing - UE Emulators 的目的，是用大量「可程式化的 UE 行為與流量」去壓測你的網路設備與核心網，包含基地台（eNB/gNB）、vRAN/O-RAN 方案、EPC/5GC、以及周邊的策略與應用平台。以 AMARI UE Simbox 類型的系統來說，它能同時模擬成百上千個 UE（依硬體與授權而定），每個 UE 都可套用不同的業務模型與行為腳本：例如不同的註冊/重連節奏、不同的上下行流量、不同的 QoS/承載配置、以及長時間穩定運行下的資源消耗與異常情境。這讓工程團隊可以把測試從「單台 UE 能跑」提升到「大量 UE 下是否仍穩定、是否有記憶體洩漏、是否有性能退化、是否在特定峰值事件崩潰」的層級。對核心網與基地台供應商而言，UE Emulator 也是回歸測試與版本比較的利器，能用一致腳本重現負載曲線，快速找出改版帶來的性能差異。
+        </p>
+        <div class="links">
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/network-testing/network-products" target="_blank" rel="noopener">Network products（UE Simbox）↗</a>
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/network-testing/network-products/amari-ue-simbox-lte-series" target="_blank" rel="noopener">Simbox LTE Series ↗</a>
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/network-testing/network-products/amari-ue-simbox-e-series" target="_blank" rel="noopener">Simbox E Series ↗</a>
+          <a class="btn" href="https://www.amarisoft.com/test-and-measurement/network-testing/network-products/amari-ue-simbox-mbs-series" target="_blank" rel="noopener">Simbox MBS Series ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="y"></span> Amarisoft Intro Page｜All product links go to Amarisoft official pages (HTTPS).
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
